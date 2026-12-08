@@ -1,0 +1,44 @@
+{
+  "youtube": {
+    "channel": "@O-stargames",
+    "channel_id": "UC5ki2emgoU_r1EWNWO9EkJQ",
+    "seed_on_first_run": true,
+    "exclude_keywords": [],
+    "include_keywords": []
+  },
+  "vk": {
+    "group_id": 215382633,
+    "token": "ВСТАВЬ_ТОКЕН",
+    "api_version": "5.199",
+    "from_group": true,
+    "signed": false,
+    "upload_thumbnail": false,
+    "extra_attachments": []
+  },
+  "post": {
+    "template": "🎬 {title}\n\n{description}\n\n▶️ Смотреть на YouTube: {url}\n\n{hashtags}",
+    "description_limit": 600,
+    "strip_links_from_description": true,
+    "hashtags": "",
+    "add_source_hashtags": false
+  },
+  "runtime": {
+    "state_file": "state.json",
+    "log_file": "logs/autopost.log",
+    "max_posts_per_run": 3,
+    "max_attempts": 3,
+    "http_timeout": 30,
+    "state_limit": 3000
+  },
+  "task": {
+    "name": "YouTubeVKAutopost",
+    "interval_minutes": 15
+  },
+  "schedule": {
+    "enabled": true,
+    "weekdays": [0, 2, 4],
+    "time": "16:30",
+    "window_minutes": 15,
+    "posts_per_slot": 1
+  }
+}
