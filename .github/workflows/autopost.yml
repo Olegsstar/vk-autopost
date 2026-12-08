@@ -1,0 +1,52 @@
+name: YouTube → VK autopost
+
+# Скрипт крутится на серверах GitHub, компьютер может быть выключен.
+on:
+  schedule:
+    # каждые 15 минут (время UTC; на точность слота не влияет — пост
+    # выходит сразу после появления нового видео на канале)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+# Два запуска одновременно не должны публиковать одно и то же видео.
+concurrency:
+  group: vk-autopost
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Собрать config.json из секретов
+        env:
+          VK_TOKEN: ${{ secrets.VK_TOKEN }}
+          VK_GROUP_ID: ${{ vars.VK_GROUP_ID || '215382633' }}
+          YT_CHANNEL: ${{ vars.YT_CHANNEL || '@O-stargames' }}
+          YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID || 'UC5ki2emgoU_r1EWNWO9EkJQ' }}
+        run: python cloud/make_config.py
+
+      - name: Один прогон автопостинга
+        run: python autopost.py --once
+
+      - name: Сохранить состояние в репозиторий
+        run: |
+          git add -f state.json
+          if ! git diff --cached --quiet; then
+            git -c user.name="autopost-bot" -c user.email="autopost-bot@users.noreply.github.com" \
+              commit -m "state: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          else
+            echo "Состояние не изменилось."
+          fi
