@@ -75,8 +75,15 @@
       "status": "seed",
       "title": "Onimusha.Way.of.the.Sword-волшебная перчатка",
       "at": "2026-12-08T14:33:47.889653+00:00"
+    },
+    "OVC2Na26gM0": {
+      "status": "posted",
+      "title": "Игромир-2026",
+      "at": "2026-12-09T15:49:38.289055+00:00",
+      "post": "https://vk.com/wall-215382633_1132",
+      "attempts": 1
     }
   },
   "initialized": true,
-  "last_run": "2026-12-09T02:52:04.622575+00:00"
+  "last_run": "2026-12-09T15:49:38.289224+00:00"
 }
