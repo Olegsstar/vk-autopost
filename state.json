@@ -82,8 +82,22 @@
       "at": "2026-12-09T15:49:38.289055+00:00",
       "post": "https://vk.com/wall-215382633_1132",
       "attempts": 1
+    },
+    "aXbTcdZSzLU": {
+      "status": "posted",
+      "title": "Смотр-blood of Rome",
+      "at": "2026-12-12T20:22:25.639014+00:00",
+      "post": "https://vk.com/wall-215382633_1198",
+      "attempts": 1
+    },
+    "bCwJ45Z13oo": {
+      "status": "posted",
+      "title": "Attack.on.Titan.3-опять тоже самое",
+      "at": "2026-12-12T20:22:27.367527+00:00",
+      "post": "https://vk.com/wall-215382633_1199",
+      "attempts": 1
     }
   },
   "initialized": true,
-  "last_run": "2026-12-11T11:47:51.229554+00:00"
+  "last_run": "2026-12-12T20:22:27.367674+00:00"
 }
