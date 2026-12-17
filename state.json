@@ -124,8 +124,15 @@
       "at": "2026-12-17T16:12:16.258317+00:00",
       "post": "https://vk.com/wall-215382633_1223",
       "attempts": 1
+    },
+    "YmXZKCWsuWY": {
+      "status": "posted",
+      "title": "Attack.on.Titan.3-опять тоже самое",
+      "at": "2026-12-17T20:34:04.376173+00:00",
+      "post": "https://vk.com/wall-215382633_1225",
+      "attempts": 1
     }
   },
   "initialized": true,
-  "last_run": "2026-12-17T16:12:16.258516+00:00"
+  "last_run": "2026-12-17T20:34:04.376350+00:00"
 }
