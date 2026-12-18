@@ -131,8 +131,15 @@
       "at": "2026-12-17T20:34:04.376173+00:00",
       "post": "https://vk.com/wall-215382633_1225",
       "attempts": 1
+    },
+    "nh_RmA6_UJ4": {
+      "status": "posted",
+      "title": "Смотр-RED BALL 4",
+      "at": "2026-12-18T16:05:37.658288+00:00",
+      "post": "https://vk.com/wall-215382633_1229",
+      "attempts": 1
     }
   },
   "initialized": true,
-  "last_run": "2026-12-18T09:58:20.439371+00:00"
+  "last_run": "2026-12-18T16:05:37.658509+00:00"
 }
